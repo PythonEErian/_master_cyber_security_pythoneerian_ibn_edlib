@@ -1,0 +1,1714 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خارطة الطريق الشاملة للأمن السيبراني | Ultimate Cybersecurity Roadmap</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'cairo': ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        'cyber-blue': '#00d4ff',
+                        'cyber-purple': '#b400ff',
+                        'cyber-pink': '#ff006e',
+                        'cyber-green': '#00ff87',
+                        'dark-bg': '#0a0e27',
+                        'card-bg': '#1a1f3a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(90deg, #00d4ff, #b400ff, #ff006e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .glow {
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 212, 255, 0.3);
+        }
+        
+        .wave-path {
+            animation: wave 20s ease-in-out infinite;
+        }
+        
+        @keyframes wave {
+            0%, 100% { d: path('M0,100 Q250,50 500,100 T1000,100'); }
+            50% { d: path('M0,100 Q250,150 500,100 T1000,100'); }
+        }
+        
+        .target-pulse {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: .5; }
+        }
+        
+        .timeline-dot {
+            position: relative;
+        }
+        
+        .timeline-dot::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            right: -20px;
+            width: 40px;
+            height: 2px;
+            background: linear-gradient(90deg, #00d4ff, transparent);
+        }
+        
+        .phase-card {
+            background: linear-gradient(135deg, rgba(26, 31, 58, 0.9) 0%, rgba(10, 14, 39, 0.9) 100%);
+            border: 1px solid rgba(0, 212, 255, 0.2);
+        }
+        
+        .certification-badge {
+            background: radial-gradient(circle at top right, rgba(180, 0, 255, 0.2), transparent);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-dark-bg text-gray-100">
+    
+    <!-- Hero Section -->
+    <div class="relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-cyber-blue/10 via-cyber-purple/10 to-cyber-pink/10"></div>
+        <div class="container mx-auto px-4 py-20 relative z-10">
+            <div class="text-center">
+                <h1 class="text-6xl md:text-8xl font-black mb-6 gradient-text">
+                    🛡️ خارطة الطريق الشاملة
+                </h1>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 text-cyber-blue">
+                    للأمن السيبراني
+                </h2>
+                <p class="text-xl md:text-2xl text-gray-300 mb-8">
+                    دليلك الشامل من المبتدئ إلى الخبير | A Comprehensive Cybersecurity Mastery Guide
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 mt-8">
+                    <span class="px-6 py-3 bg-cyber-blue/20 rounded-full border border-cyber-blue text-cyber-blue font-semibold">
+                        مسارات متعددة | Multiple Paths
+                    </span>
+                    <span class="px-6 py-3 bg-cyber-purple/20 rounded-full border border-cyber-purple text-cyber-purple font-semibold">
+                        موارد مجانية | Free Resources
+                    </span>
+                    <span class="px-6 py-3 bg-cyber-pink/20 rounded-full border border-cyber-pink text-cyber-pink font-semibold">
+                        تمارين عملية | Practical Labs
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Introduction Section -->
+    <div class="container mx-auto px-4 py-16">
+        <div class="max-w-4xl mx-auto">
+            <div class="phase-card rounded-2xl p-8 mb-12">
+                <h3 class="text-3xl font-bold mb-6 text-cyber-green">📖 المقدمة | Introduction</h3>
+                <p class="text-lg text-gray-300 leading-relaxed mb-4">
+                    مرحباً بك في خارطة الطريق الشاملة للأمن السيبراني! هذا الدليل الشامل مصمم لمساعدتك على التنقل في عالم الأمن السيبراني المعقد، حيث يوفر مساراً واضحاً من المستوى المبتدئ إلى مستوى الخبير.
+                </p>
+                <p class="text-lg text-gray-300 leading-relaxed">
+                    الأمن السيبراني هو مجال واسع ومتطور باستمرار يتطلب التعلم المستمر والتكيف. تم تصميم خارطة الطريق هذه لتوفير هيكل لرحلة التعلم الخاصة بك، مما يساعدك على بناء أساس متين قبل الانتقال إلى مجالات أكثر تخصصاً.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Roadmap Phases Timeline -->
+    <div class="container mx-auto px-4 py-16">
+        <h2 class="text-5xl font-bold text-center mb-16 gradient-text">خارطة الطريق الكاملة | Complete Roadmap</h2>
+        
+        <div class="relative">
+            <!-- Timeline Line -->
+            <div class="hidden md:block absolute right-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-cyber-blue via-cyber-purple to-cyber-pink transform translate-x-1/2"></div>
+            
+            <!-- Phase 1: Foundation -->
+            <div class="mb-16 flex flex-col md:flex-row items-start">
+                <div class="w-full md:w-5/12 md:text-left mb-8 md:mb-0">
+                    <div class="phase-card rounded-2xl p-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-full bg-cyber-blue flex items-center justify-center text-3xl font-bold">1</div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-cyber-blue">المرحلة الأساسية</h3>
+                                <p class="text-sm text-gray-400">Foundation Phase (3-6 أشهر | months)</p>
+                            </div>
+                        </div>
+
+                        <!-- Target 1.1: Computer Fundamentals -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-blue">
+                            <h4 class="text-xl font-bold text-cyber-blue mb-4">🎯 1.1 أساسيات الحاسوب | Computer Fundamentals</h4>
+                            
+                            <div class="space-y-4">
+                                <!-- OS -->
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أنظمة التشغيل | Operating Systems:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">1.</span>
+                                            <a href="https://www.edx.org/course/introduction-computer-science-harvardx-cs50x" target="_blank" class="hover:text-cyber-blue transition-colors">CS50: Introduction to Computer Science</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">2.</span>
+                                            <a href="http://pages.cs.wisc.edu/~remzi/OSTEP/" target="_blank" class="hover:text-cyber-blue transition-colors">Operating Systems: Three Easy Pieces</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">3.</span>
+                                            <span class="text-gray-400">📖 Book: "Modern Operating Systems" - Tanenbaum</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <!-- Networking -->
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">الشبكات | Networking:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">4.</span>
+                                            <a href="https://www.practicalnetworking.net/" target="_blank" class="hover:text-cyber-blue transition-colors">Practical Networking - Complete Course</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">5.</span>
+                                            <a href="https://cs144.github.io/" target="_blank" class="hover:text-cyber-blue transition-colors">Stanford CS144: Computer Networking</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">6.</span>
+                                            <a href="https://www.youtube.com/playlist?list=PLW8bTPfXNGdC5Co0VnBK1yVzAwSSphzpJ" target="_blank" class="hover:text-cyber-blue transition-colors">Wireshark Tutorial (YouTube)</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">7.</span>
+                                            <span class="text-gray-400">🔧 Practice: Cisco Packet Tracer + GNS3</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <!-- Programming -->
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">البرمجة | Programming:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">8.</span>
+                                            <a href="https://www.py4e.com/" target="_blank" class="hover:text-cyber-blue transition-colors">Python for Everybody</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">9.</span>
+                                            <a href="https://automatetheboringstuff.com/" target="_blank" class="hover:text-cyber-blue transition-colors">Automate the Boring Stuff with Python</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">10.</span>
+                                            <a href="https://www.codecademy.com/learn/learn-python-3" target="_blank" class="hover:text-cyber-blue transition-colors">Codecademy Python Course</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">11.</span>
+                                            <span class="text-gray-400">💻 Practice: HackerRank + LeetCode (Easy)</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <!-- Linux -->
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">لينكس | Linux:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">12.</span>
+                                            <a href="https://linuxjourney.com/" target="_blank" class="hover:text-cyber-blue transition-colors">Linux Journey - Complete Path</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">13.</span>
+                                            <a href="https://overthewire.org/wargames/bandit/" target="_blank" class="hover:text-cyber-blue transition-colors">OverTheWire: Bandit</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">14.</span>
+                                            <span class="text-gray-400">📖 Book: "The Linux Command Line" - Shotts</span>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 1.2: Security Principles -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-blue">
+                            <h4 class="text-xl font-bold text-cyber-blue mb-4">🎯 1.2 مبادئ الأمن | Security Principles</h4>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أساسيات الأمن | Security Basics:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">15.</span>
+                                            <a href="https://www.cybrary.it/course/introduction-to-it-and-cybersecurity/" target="_blank" class="hover:text-cyber-blue transition-colors">Cybrary: Intro to IT & Cybersecurity</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">16.</span>
+                                            <a href="https://www.edx.org/course/introduction-to-cybersecurity" target="_blank" class="hover:text-cyber-blue transition-colors">edX: Introduction to Cybersecurity</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">17.</span>
+                                            <a href="https://www.nist.gov/cyberframework" target="_blank" class="hover:text-cyber-blue transition-colors">NIST Cybersecurity Framework</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">التشفير | Cryptography:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">18.</span>
+                                            <a href="https://www.coursera.org/learn/crypto" target="_blank" class="hover:text-cyber-blue transition-colors">Cryptography I (Stanford - Coursera)</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">19.</span>
+                                            <a href="https://www.khanacademy.org/computing/computer-science/cryptography" target="_blank" class="hover:text-cyber-blue transition-colors">Khan Academy: Cryptography</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">20.</span>
+                                            <a href="https://cryptopals.com/" target="_blank" class="hover:text-cyber-blue transition-colors">🔥 Practice: Cryptopals Challenges</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 1.3: Basic Tools -->
+                        <div class="bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-blue">
+                            <h4 class="text-xl font-bold text-cyber-blue mb-4">🎯 1.3 الأدوات الأساسية | Basic Tools</h4>
+                            
+                            <ol class="space-y-2 mr-4">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-cyber-blue font-bold min-w-[24px]">21.</span>
+                                    <span class="text-gray-400">🔧 Setup Kali Linux (VirtualBox)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-cyber-blue font-bold min-w-[24px]">22.</span>
+                                    <a href="https://nmap.org/book/man.html" target="_blank" class="hover:text-cyber-blue transition-colors">Nmap Network Scanning</a>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-cyber-blue font-bold min-w-[24px]">23.</span>
+                                    <span class="text-gray-400">Wireshark Packet Analysis</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-cyber-blue font-bold min-w-[24px]">24.</span>
+                                    <a href="https://www.offensive-security.com/metasploit-unleashed/" target="_blank" class="hover:text-cyber-blue transition-colors">Metasploit Unleashed</a>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-cyber-blue font-bold min-w-[24px]">25.</span>
+                                    <a href="https://tryhackme.com/room/introtoresearch" target="_blank" class="hover:text-cyber-blue transition-colors">🎮 TryHackMe: Beginner Path</a>
+                                </li>
+                            </ol>
+                        </div>
+
+                        <div class="mt-6 p-4 bg-cyber-blue/10 rounded-lg border border-cyber-blue">
+                            <p class="text-sm text-center">
+                                ✅ <strong>الهدف النهائي | Final Goal:</strong> CompTIA Security+ Certification
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:flex w-2/12 justify-center pt-8">
+                    <div class="w-20 h-20 rounded-full bg-cyber-blue glow flex items-center justify-center text-2xl font-bold target-pulse">🎯</div>
+                </div>
+                <div class="w-full md:w-5/12"></div>
+            </div>
+
+            <!-- Phase 2: Technical Skills -->
+            <div class="mb-16 flex flex-col md:flex-row items-start">
+                <div class="w-full md:w-5/12"></div>
+                <div class="hidden md:flex w-2/12 justify-center pt-8">
+                    <div class="w-20 h-20 rounded-full bg-cyber-purple glow flex items-center justify-center text-2xl font-bold target-pulse">🔧</div>
+                </div>
+                <div class="w-full md:w-5/12 md:text-right mb-8 md:mb-0">
+                    <div class="phase-card rounded-2xl p-8">
+                        <div class="flex items-center gap-4 mb-6 flex-row-reverse">
+                            <div class="w-16 h-16 rounded-full bg-cyber-purple flex items-center justify-center text-3xl font-bold">2</div>
+                            <div class="text-right">
+                                <h3 class="text-3xl font-bold text-cyber-purple">المهارات التقنية</h3>
+                                <p class="text-sm text-gray-400">Technical Skills (6-9 أشهر | months)</p>
+                            </div>
+                        </div>
+
+                        <!-- Target 2.1: Network Security -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-l-4 border-cyber-purple">
+                            <h4 class="text-xl font-bold text-cyber-purple mb-4 text-right">🎯 2.1 أمن الشبكات | Network Security</h4>
+                            
+                            <div class="space-y-4 text-right">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">بروتوكولات الشبكات | Network Protocols:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">26.</span>
+                                            <a href="https://www.professormesser.com/network-plus/n10-008/n10-008-training-course/" target="_blank" class="hover:text-cyber-purple transition-colors">Professor Messer: Network+ Course</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">27.</span>
+                                            <a href="https://www.cybrary.it/course/cyber-network-security" target="_blank" class="hover:text-cyber-purple transition-colors">Cybrary: Network Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">28.</span>
+                                            <span class="text-gray-400">📖 Book: "Network Security Essentials" - Stallings</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">جدران الحماية | Firewalls & IDS/IPS:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">29.</span>
+                                            <a href="https://www.netgate.com/training/pfsense-fundamentals-and-advanced-application" target="_blank" class="hover:text-cyber-purple transition-colors">pfSense Fundamentals Course</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">30.</span>
+                                            <a href="https://suricata.io/" target="_blank" class="hover:text-cyber-purple transition-colors">Suricata IDS/IPS Setup</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">31.</span>
+                                            <span class="text-gray-400">🔧 Practice: Security Onion Lab</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">الاتصالات الآمنة | VPN & Secure Comms:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">32.</span>
+                                            <a href="https://openvpn.net/community-resources/how-to/" target="_blank" class="hover:text-cyber-purple transition-colors">OpenVPN Setup & Configuration</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">33.</span>
+                                            <a href="https://www.wireguard.com/quickstart/" target="_blank" class="hover:text-cyber-purple transition-colors">WireGuard VPN Tutorial</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 2.2: System Security -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-l-4 border-cyber-purple">
+                            <h4 class="text-xl font-bold text-cyber-purple mb-4 text-right">🎯 2.2 أمن الأنظمة | System Security</h4>
+                            
+                            <div class="space-y-4 text-right">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أمن أنظمة التشغيل | OS Security:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">34.</span>
+                                            <a href="https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/" target="_blank" class="hover:text-cyber-purple transition-colors">Windows Security Fundamentals</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">35.</span>
+                                            <a href="https://www.udemy.com/course/linux-security-fundamentals/" target="_blank" class="hover:text-cyber-purple transition-colors">Linux Security Fundamentals</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">36.</span>
+                                            <a href="https://www.cisecurity.org/cis-benchmarks/" target="_blank" class="hover:text-cyber-purple transition-colors">CIS Benchmarks Implementation</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">حماية نقاط النهاية | Endpoint Protection:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">37.</span>
+                                            <a href="https://docs.microsoft.com/en-us/microsoft-365/security/defender-endpoint/" target="_blank" class="hover:text-cyber-purple transition-colors">Microsoft Defender for Endpoint</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">38.</span>
+                                            <a href="https://wazuh.com/" target="_blank" class="hover:text-cyber-purple transition-colors">Wazuh HIDS Setup & Config</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">39.</span>
+                                            <span class="text-gray-400">🔧 Practice: OSSEC Lab</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">إدارة الثغرات | Vulnerability Management:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">40.</span>
+                                            <a href="https://www.tenable.com/products/nessus/nessus-essentials" target="_blank" class="hover:text-cyber-purple transition-colors">Nessus Essentials Training</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">41.</span>
+                                            <a href="https://www.openvas.org/" target="_blank" class="hover:text-cyber-purple transition-colors">OpenVAS Scanning Tutorial</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">42.</span>
+                                            <a href="https://sourceforge.net/projects/metasploitable/" target="_blank" class="hover:text-cyber-purple transition-colors">🎮 Practice: Metasploitable VM</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 2.3: Web Application Security -->
+                        <div class="bg-dark-bg rounded-xl p-6 border-l-4 border-cyber-purple">
+                            <h4 class="text-xl font-bold text-cyber-purple mb-4 text-right">🎯 2.3 أمن تطبيقات الويب | Web App Security</h4>
+                            
+                            <div class="space-y-4 text-right">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">OWASP Top 10:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">43.</span>
+                                            <a href="https://owasp.org/www-project-top-ten/" target="_blank" class="hover:text-cyber-purple transition-colors">OWASP Top 10 Study Guide</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">44.</span>
+                                            <a href="https://portswigger.net/web-security" target="_blank" class="hover:text-cyber-purple transition-colors">PortSwigger Web Security Academy</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">45.</span>
+                                            <a href="https://github.com/digininja/DVWA" target="_blank" class="hover:text-cyber-purple transition-colors">🎮 Practice: DVWA (All Levels)</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">46.</span>
+                                            <a href="https://owasp.org/www-project-juice-shop/" target="_blank" class="hover:text-cyber-purple transition-colors">🎮 Practice: OWASP Juice Shop</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">اختبار الاختراق | Penetration Testing:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">47.</span>
+                                            <a href="https://portswigger.net/burp" target="_blank" class="hover:text-cyber-purple transition-colors">Burp Suite Professional Training</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">48.</span>
+                                            <a href="https://www.zaproxy.org/getting-started/" target="_blank" class="hover:text-cyber-purple transition-colors">OWASP ZAP Getting Started</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">49.</span>
+                                            <a href="https://pentesterlab.com/" target="_blank" class="hover:text-cyber-purple transition-colors">PentesterLab Exercises</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">البرمجة الآمنة | Secure Coding:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">50.</span>
+                                            <a href="https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/" target="_blank" class="hover:text-cyber-purple transition-colors">OWASP Secure Coding Practices</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">51.</span>
+                                            <span class="text-gray-400">📖 Book: "Web Application Hacker's Handbook"</span>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 p-4 bg-cyber-purple/10 rounded-lg border border-cyber-purple">
+                            <p class="text-sm text-center">
+                                ✅ <strong>الهدف النهائي | Final Goal:</strong> CEH + CompTIA CySA+ Certifications
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 3: Specialization -->
+            <div class="mb-16 flex flex-col md:flex-row items-start">
+                <div class="w-full md:w-5/12 md:text-left mb-8 md:mb-0">
+                    <div class="phase-card rounded-2xl p-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-full bg-cyber-pink flex items-center justify-center text-3xl font-bold">3</div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-cyber-pink">التخصص</h3>
+                                <p class="text-sm text-gray-400">Specialization (9-12 شهر | months)</p>
+                            </div>
+                        </div>
+
+                        <!-- Target 3.1: Offensive Security -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-pink">
+                            <h4 class="text-xl font-bold text-cyber-pink mb-4">🎯 3.1 الأمن الهجومي | Offensive Security</h4>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">منهجية الاختراق | Penetration Testing:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">52.</span>
+                                            <a href="https://tryhackme.com/path/outline/beginner" target="_blank" class="hover:text-cyber-pink transition-colors">TryHackMe: Complete Beginner Path</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">53.</span>
+                                            <a href="https://tryhackme.com/path/outline/jrpenetrationtester" target="_blank" class="hover:text-cyber-pink transition-colors">TryHackMe: Jr Penetration Tester</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">54.</span>
+                                            <a href="https://academy.hackthebox.com/" target="_blank" class="hover:text-cyber-pink transition-colors">HackTheBox Academy: Penetration Testing</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">55.</span>
+                                            <a href="http://www.pentest-standard.org/" target="_blank" class="hover:text-cyber-pink transition-colors">PTES - Penetration Testing Standard</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">56.</span>
+                                            <span class="text-gray-400">📖 Book: "The Hacker Playbook 3" - Peter Kim</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">تقنيات الاستغلال | Exploitation:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">57.</span>
+                                            <a href="https://www.offensive-security.com/metasploit-unleashed/" target="_blank" class="hover:text-cyber-pink transition-colors">Metasploit Unleashed (Complete)</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">58.</span>
+                                            <a href="https://github.com/wtsxDev/Exploit-Development" target="_blank" class="hover:text-cyber-pink transition-colors">Exploit Development Guide</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">59.</span>
+                                            <a href="https://www.youtube.com/watch?v=1S0aBV-Waeo" target="_blank" class="hover:text-cyber-pink transition-colors">Buffer Overflow Tutorial</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">60.</span>
+                                            <span class="text-gray-400">🎮 Practice: HackTheBox Boxes (Easy → Medium)</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">الهندسة الاجتماعية | Social Engineering:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">61.</span>
+                                            <a href="https://www.social-engineer.org/" target="_blank" class="hover:text-cyber-pink transition-colors">Social Engineering Framework</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">62.</span>
+                                            <a href="https://github.com/trustedsec/social-engineer-toolkit" target="_blank" class="hover:text-cyber-pink transition-colors">SET - Social Engineer Toolkit</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">63.</span>
+                                            <a href="https://getgophish.com/" target="_blank" class="hover:text-cyber-pink transition-colors">🔧 Practice: Gophish Phishing Lab</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 3.2: Defensive Security -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-pink">
+                            <h4 class="text-xl font-bold text-cyber-pink mb-4">🎯 3.2 الأمن الدفاعي | Defensive Security</h4>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">مركز العمليات الأمنية | SOC:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">64.</span>
+                                            <a href="https://app.letsdefend.io/path/soc-analyst-learning-path" target="_blank" class="hover:text-cyber-pink transition-colors">LetsDefend: SOC Analyst Path</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">65.</span>
+                                            <a href="https://blueteamlabs.online/" target="_blank" class="hover:text-cyber-pink transition-colors">Blue Team Labs Online</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">66.</span>
+                                            <a href="https://www.splunk.com/" target="_blank" class="hover:text-cyber-pink transition-colors">Splunk Fundamentals Course</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">67.</span>
+                                            <a href="https://www.elastic.co/elastic-stack" target="_blank" class="hover:text-cyber-pink transition-colors">ELK Stack (SIEM) Training</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">الاستجابة للحوادث | Incident Response:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">68.</span>
+                                            <a href="https://www.sans.org/white-papers/33901/" target="_blank" class="hover:text-cyber-pink transition-colors">SANS Incident Handler's Handbook</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">69.</span>
+                                            <a href="https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf" target="_blank" class="hover:text-cyber-pink transition-colors">NIST Incident Response Guide</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">70.</span>
+                                            <a href="https://thehive-project.org/" target="_blank" class="hover:text-cyber-pink transition-colors">🔧 TheHive Platform Setup</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">71.</span>
+                                            <span class="text-gray-400">📖 Book: "Incident Response & Computer Forensics"</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">التحليل الجنائي | Digital Forensics:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">72.</span>
+                                            <a href="https://www.autopsy.com/" target="_blank" class="hover:text-cyber-pink transition-colors">Autopsy Digital Forensics</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">73.</span>
+                                            <a href="https://www.volatilityfoundation.org/" target="_blank" class="hover:text-cyber-pink transition-colors">Volatility Memory Forensics</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">74.</span>
+                                            <a href="https://cyberdefenders.org/" target="_blank" class="hover:text-cyber-pink transition-colors">🎮 CyberDefenders Challenges</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 3.3: Cloud Security -->
+                        <div class="bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-pink">
+                            <h4 class="text-xl font-bold text-cyber-pink mb-4">🎯 3.3 أمن السحابة | Cloud Security</h4>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أساسيات السحابة | Cloud Fundamentals:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">75.</span>
+                                            <a href="https://aws.amazon.com/training/course-descriptions/security-fundamentals/" target="_blank" class="hover:text-cyber-pink transition-colors">AWS Security Fundamentals</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">76.</span>
+                                            <a href="https://learn.microsoft.com/en-us/training/courses/az-500t00" target="_blank" class="hover:text-cyber-pink transition-colors">Azure Security Technologies (AZ-500)</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">77.</span>
+                                            <a href="https://cloud.google.com/security/" target="_blank" class="hover:text-cyber-pink transition-colors">Google Cloud Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">78.</span>
+                                            <a href="https://cloudsecurityalliance.org/education/" target="_blank" class="hover:text-cyber-pink transition-colors">Cloud Security Alliance Courses</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أمن الحاويات | Container Security:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">79.</span>
+                                            <a href="https://docs.docker.com/engine/security/" target="_blank" class="hover:text-cyber-pink transition-colors">Docker Security Best Practices</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">80.</span>
+                                            <a href="https://kubernetes.io/docs/concepts/security/" target="_blank" class="hover:text-cyber-pink transition-colors">Kubernetes Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">81.</span>
+                                            <a href="https://github.com/aquasecurity/trivy" target="_blank" class="hover:text-cyber-pink transition-colors">🔧 Trivy Container Scanner</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 p-4 bg-cyber-pink/10 rounded-lg border border-cyber-pink">
+                            <p class="text-sm text-center">
+                                ✅ <strong>الهدف النهائي | Final Goal:</strong> OSCP (Offensive) OR GCIH (Defensive) OR CCSP (Cloud)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:flex w-2/12 justify-center pt-8">
+                    <div class="w-20 h-20 rounded-full bg-cyber-pink glow flex items-center justify-center text-2xl font-bold target-pulse">⚔️</div>
+                </div>
+                <div class="w-full md:w-5/12"></div>
+            </div>
+
+            <!-- Phase 4: Advanced -->
+            <div class="mb-16 flex flex-col md:flex-row items-start">
+                <div class="w-full md:w-5/12"></div>
+                <div class="hidden md:flex w-2/12 justify-center pt-8">
+                    <div class="w-20 h-20 rounded-full bg-cyber-green glow flex items-center justify-center text-2xl font-bold target-pulse">🚀</div>
+                </div>
+                <div class="w-full md:w-5/12 md:text-right mb-8 md:mb-0">
+                    <div class="phase-card rounded-2xl p-8">
+                        <div class="flex items-center gap-4 mb-6 flex-row-reverse">
+                            <div class="w-16 h-16 rounded-full bg-cyber-green flex items-center justify-center text-3xl font-bold">4</div>
+                            <div class="text-right">
+                                <h3 class="text-3xl font-bold text-cyber-green">المستوى المتقدم</h3>
+                                <p class="text-sm text-gray-400">Advanced Phase (12+ أشهر | months)</p>
+                            </div>
+                        </div>
+
+                        <!-- Target 4.1: Malware Analysis -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-l-4 border-cyber-green">
+                            <h4 class="text-xl font-bold text-cyber-green mb-4 text-right">🎯 4.1 تحليل البرمجيات الخبيثة | Malware Analysis</h4>
+                            
+                            <div class="space-y-4 text-right">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">الهندسة العكسية | Reverse Engineering:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">82.</span>
+                                            <a href="https://nostarch.com/malware" target="_blank" class="hover:text-cyber-green transition-colors">📖 "Practical Malware Analysis" Book</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">83.</span>
+                                            <a href="https://www.youtube.com/c/OALabs" target="_blank" class="hover:text-cyber-green transition-colors">OALabs YouTube Channel</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">84.</span>
+                                            <a href="https://ghidra-sre.org/" target="_blank" class="hover:text-cyber-green transition-colors">🔧 Ghidra Reverse Engineering</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">85.</span>
+                                            <a href="https://hex-rays.com/ida-pro/" target="_blank" class="hover:text-cyber-green transition-colors">IDA Pro Tutorial</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">86.</span>
+                                            <a href="https://cuckoosandbox.org/" target="_blank" class="hover:text-cyber-green transition-colors">🔧 Cuckoo Sandbox Setup</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">87.</span>
+                                            <a href="https://remnux.org/" target="_blank" class="hover:text-cyber-green transition-colors">🔧 REMnux Malware Analysis</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">التحليل الديناميكي | Dynamic Analysis:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">88.</span>
+                                            <a href="https://fumalwareanalysis.blogspot.com/" target="_blank" class="hover:text-cyber-green transition-colors">Malware Analysis Tutorials</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">89.</span>
+                                            <a href="https://any.run/" target="_blank" class="hover:text-cyber-green transition-colors">🎮 ANY.RUN Interactive Sandbox</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 4.2: Threat Intelligence -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-l-4 border-cyber-green">
+                            <h4 class="text-xl font-bold text-cyber-green mb-4 text-right">🎯 4.2 استخبارات التهديدات | Threat Intelligence</h4>
+                            
+                            <div class="space-y-4 text-right">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">MITRE ATT&CK:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">90.</span>
+                                            <a href="https://attack.mitre.org/" target="_blank" class="hover:text-cyber-green transition-colors">MITRE ATT&CK Framework</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">91.</span>
+                                            <a href="https://attack.mitre.org/groups/" target="_blank" class="hover:text-cyber-green transition-colors">APT Groups Study</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">92.</span>
+                                            <a href="https://apt.etda.or.th/cgi-bin/aptgroups.cgi" target="_blank" class="hover:text-cyber-green transition-colors">APT Encyclopedia</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">منصات الاستخبارات | Threat Intel Platforms:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">93.</span>
+                                            <a href="https://www.misp-project.org/" target="_blank" class="hover:text-cyber-green transition-colors">🔧 MISP Platform Setup</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">94.</span>
+                                            <a href="https://www.opencti.io/" target="_blank" class="hover:text-cyber-green transition-colors">OpenCTI Platform</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">95.</span>
+                                            <span class="text-gray-400">📖 Book: "Intelligence-Driven Incident Response"</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">صيد التهديدات | Threat Hunting:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">96.</span>
+                                            <a href="https://virustotal.github.io/yara/" target="_blank" class="hover:text-cyber-green transition-colors">YARA Rules Creation</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">97.</span>
+                                            <a href="https://github.com/SigmaHQ/sigma" target="_blank" class="hover:text-cyber-green transition-colors">Sigma Detection Rules</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 4.3: Specialized Domains -->
+                        <div class="bg-dark-bg rounded-xl p-6 border-l-4 border-cyber-green">
+                            <h4 class="text-xl font-bold text-cyber-green mb-4 text-right">🎯 4.3 المجالات المتخصصة | Specialized Domains</h4>
+                            
+                            <div class="space-y-4 text-right">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أمن إنترنت الأشياء | IoT Security:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">98.</span>
+                                            <a href="https://owasp.org/www-project-internet-of-things/" target="_blank" class="hover:text-cyber-green transition-colors">OWASP IoT Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">99.</span>
+                                            <a href="https://www.shodan.io/" target="_blank" class="hover:text-cyber-green transition-colors">🔧 Shodan IoT Search Engine</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">100.</span>
+                                            <span class="text-gray-400">📖 Book: "Practical IoT Hacking"</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أمن الأجهزة المحمولة | Mobile Security:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">101.</span>
+                                            <a href="https://owasp.org/www-project-mobile-security-testing-guide/" target="_blank" class="hover:text-cyber-green transition-colors">OWASP Mobile Security Testing Guide</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">102.</span>
+                                            <a href="https://github.com/MobSF/Mobile-Security-Framework-MobSF" target="_blank" class="hover:text-cyber-green transition-colors">🔧 MobSF Framework</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">103.</span>
+                                            <a href="https://frida.re/" target="_blank" class="hover:text-cyber-green transition-colors">Frida Dynamic Instrumentation</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">أنظمة التحكم الصناعية | ICS/SCADA:</h5>
+                                    <ol class="space-y-2 ml-4">
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">104.</span>
+                                            <a href="https://us-cert.cisa.gov/ics/Training-Available-Through-ICS-CERT" target="_blank" class="hover:text-cyber-green transition-colors">ICS-CERT Training</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">105.</span>
+                                            <a href="https://csrc.nist.gov/publications/detail/sp/800-82/rev-2/final" target="_blank" class="hover:text-cyber-green transition-colors">NIST SP 800-82: ICS Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2 flex-row-reverse">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">106.</span>
+                                            <span class="text-gray-400">📖 Book: "Industrial Network Security"</span>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 p-4 bg-cyber-green/10 rounded-lg border border-cyber-green">
+                            <p class="text-sm text-center">
+                                ✅ <strong>الهدف النهائي | Final Goal:</strong> GREM / OSCE / OSEE / Specialized Certifications
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 5: Professional Development -->
+            <div class="mb-16 flex flex-col md:flex-row items-start">
+                <div class="w-full md:w-5/12 md:text-left mb-8 md:mb-0">
+                    <div class="phase-card rounded-2xl p-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-16 h-16 rounded-full bg-gradient-to-r from-cyber-blue to-cyber-purple flex items-center justify-center text-3xl font-bold">5</div>
+                            <div>
+                                <h3 class="text-3xl font-bold gradient-text">التطوير المهني</h3>
+                                <p class="text-sm text-gray-400">Professional Development (مستمر | Ongoing)</p>
+                            </div>
+                        </div>
+
+                        <!-- Target 5.1: Certifications -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-blue">
+                            <h4 class="text-xl font-bold text-cyber-blue mb-4">🎯 5.1 الشهادات المهنية | Certifications Path</h4>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">المبتدئ | Entry Level:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">107.</span>
+                                            <a href="https://www.comptia.org/certifications/security" target="_blank" class="hover:text-cyber-blue transition-colors">CompTIA Security+</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-blue font-bold min-w-[24px]">108.</span>
+                                            <a href="https://www.comptia.org/certifications/network" target="_blank" class="hover:text-cyber-blue transition-colors">CompTIA Network+</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">المتوسط | Intermediate:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">109.</span>
+                                            <a href="https://www.comptia.org/certifications/cybersecurity-analyst" target="_blank" class="hover:text-cyber-purple transition-colors">CompTIA CySA+</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">110.</span>
+                                            <a href="https://www.comptia.org/certifications/pentest" target="_blank" class="hover:text-cyber-purple transition-colors">CompTIA PenTest+</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">111.</span>
+                                            <a href="https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/" target="_blank" class="hover:text-cyber-purple transition-colors">CEH - Certified Ethical Hacker</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">112.</span>
+                                            <a href="https://www.giac.org/certification/security-essentials-gsec" target="_blank" class="hover:text-cyber-purple transition-colors">GIAC GSEC</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">المتقدم | Advanced:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">113.</span>
+                                            <a href="https://www.offensive-security.com/pwk-oscp/" target="_blank" class="hover:text-cyber-pink transition-colors">🔥 OSCP - Offensive Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">114.</span>
+                                            <a href="https://www.isc2.org/Certifications/CISSP" target="_blank" class="hover:text-cyber-pink transition-colors">CISSP - (ISC)²</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">115.</span>
+                                            <a href="https://www.isaca.org/credentialing/cism" target="_blank" class="hover:text-cyber-pink transition-colors">CISM - ISACA</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">116.</span>
+                                            <a href="https://www.giac.org/certification/certified-incident-handler-gcih" target="_blank" class="hover:text-cyber-pink transition-colors">GIAC GCIH</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">التخصصات | Specialized:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">117.</span>
+                                            <a href="https://www.isc2.org/Certifications/CCSP" target="_blank" class="hover:text-cyber-green transition-colors">CCSP - Cloud Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">118.</span>
+                                            <a href="https://www.giac.org/certification/certified-forensic-analyst-gcfa" target="_blank" class="hover:text-cyber-green transition-colors">GIAC GCFA - Forensics</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">119.</span>
+                                            <a href="https://www.offensive-security.com/ctp-osce/" target="_blank" class="hover:text-cyber-green transition-colors">OSCE - Advanced Exploitation</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-green font-bold min-w-[24px]">120.</span>
+                                            <a href="https://www.isaca.org/credentialing/cisa" target="_blank" class="hover:text-cyber-green transition-colors">CISA - Audit</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 5.2: Professional Networking -->
+                        <div class="mb-6 bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-purple">
+                            <h4 class="text-xl font-bold text-cyber-purple mb-4">🎯 5.2 الشبكة المهنية | Professional Network</h4>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">المجتمعات | Communities:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">121.</span>
+                                            <a href="https://www.reddit.com/r/cybersecurity/" target="_blank" class="hover:text-cyber-purple transition-colors">Reddit r/cybersecurity</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">122.</span>
+                                            <a href="https://security.stackexchange.com/" target="_blank" class="hover:text-cyber-purple transition-colors">Security StackExchange</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">123.</span>
+                                            <a href="https://owasp.org/" target="_blank" class="hover:text-cyber-purple transition-colors">OWASP Community</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">124.</span>
+                                            <a href="https://discord.gg/tryhackme" target="_blank" class="hover:text-cyber-purple transition-colors">TryHackMe Discord</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">المؤتمرات | Conferences:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">125.</span>
+                                            <a href="https://www.defcon.org/" target="_blank" class="hover:text-cyber-purple transition-colors">DEF CON</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">126.</span>
+                                            <a href="https://www.blackhat.com/" target="_blank" class="hover:text-cyber-purple transition-colors">Black Hat</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">127.</span>
+                                            <a href="https://www.rsaconference.com/" target="_blank" class="hover:text-cyber-purple transition-colors">RSA Conference</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-purple font-bold min-w-[24px]">128.</span>
+                                            <a href="http://www.securitybsides.com/" target="_blank" class="hover:text-cyber-purple transition-colors">BSides Events</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Target 5.3: Continuous Learning -->
+                        <div class="bg-dark-bg rounded-xl p-6 border-r-4 border-cyber-pink">
+                            <h4 class="text-xl font-bold text-cyber-pink mb-4">🎯 5.3 التعلم المستمر | Continuous Learning</h4>
+                            
+                            <div class="space-y-4">
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">المدونات والأخبار | Blogs & News:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">129.</span>
+                                            <a href="https://krebsonsecurity.com/" target="_blank" class="hover:text-cyber-pink transition-colors">Krebs on Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">130.</span>
+                                            <a href="https://www.schneier.com/" target="_blank" class="hover:text-cyber-pink transition-colors">Schneier on Security</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">131.</span>
+                                            <a href="https://thehackernews.com/" target="_blank" class="hover:text-cyber-pink transition-colors">The Hacker News</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">132.</span>
+                                            <a href="https://www.darkreading.com/" target="_blank" class="hover:text-cyber-pink transition-colors">Dark Reading</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">مسابقات CTF | CTF Competitions:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">133.</span>
+                                            <a href="https://ctftime.org/" target="_blank" class="hover:text-cyber-pink transition-colors">🚩 CTFtime - Track all CTFs</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">134.</span>
+                                            <a href="https://picoctf.org/" target="_blank" class="hover:text-cyber-pink transition-colors">PicoCTF</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">135.</span>
+                                            <a href="https://ctflearn.com/" target="_blank" class="hover:text-cyber-pink transition-colors">CTFlearn</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">136.</span>
+                                            <a href="https://cryptohack.org/" target="_blank" class="hover:text-cyber-pink transition-colors">CryptoHack</a>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">البحث والمساهمة | Research & Contribute:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">137.</span>
+                                            <a href="https://hackerone.com/" target="_blank" class="hover:text-cyber-pink transition-colors">💰 HackerOne Bug Bounty</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">138.</span>
+                                            <a href="https://www.bugcrowd.com/" target="_blank" class="hover:text-cyber-pink transition-colors">💰 Bugcrowd Platform</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">139.</span>
+                                            <a href="https://github.com/" target="_blank" class="hover:text-cyber-pink transition-colors">GitHub - Contribute to Projects</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">140.</span>
+                                            <span class="text-gray-400">✍️ Start Your Security Blog</span>
+                                        </li>
+                                    </ol>
+                                </div>
+
+                                <div>
+                                    <h5 class="font-semibold text-gray-200 mb-2">قنوات يوتيوب | YouTube Channels:</h5>
+                                    <ol class="space-y-2 mr-4">
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">141.</span>
+                                            <a href="https://www.youtube.com/user/RootOfTheNull" target="_blank" class="hover:text-cyber-pink transition-colors">John Hammond</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">142.</span>
+                                            <a href="https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA" target="_blank" class="hover:text-cyber-pink transition-colors">IppSec</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">143.</span>
+                                            <a href="https://www.youtube.com/channel/UC0ArlFuFYMpEewyRBzdLHiw" target="_blank" class="hover:text-cyber-pink transition-colors">The Cyber Mentor</a>
+                                        </li>
+                                        <li class="flex items-start gap-2">
+                                            <span class="text-cyber-pink font-bold min-w-[24px]">144.</span>
+                                            <a href="https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w" target="_blank" class="hover:text-cyber-pink transition-colors">LiveOverflow</a>
+                                        </li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-6 p-4 bg-gradient-to-r from-cyber-blue/10 to-cyber-purple/10 rounded-lg border border-cyber-blue">
+                            <p class="text-sm text-center">
+                                ✅ <strong>الهدف النهائي | Final Goal:</strong> Become a Recognized Security Expert & Give Back to Community
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:flex w-2/12 justify-center pt-8">
+                    <div class="w-20 h-20 rounded-full bg-gradient-to-r from-cyber-blue to-cyber-purple glow flex items-center justify-center text-2xl font-bold target-pulse">👑</div>
+                </div>
+                <div class="w-full md:w-5/12"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Certifications Section -->
+    <div class="container mx-auto px-4 py-16">
+        <h2 class="text-5xl font-bold text-center mb-16 gradient-text">الشهادات المهنية | Certifications</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Entry Level -->
+            <div class="certification-badge phase-card rounded-2xl p-6 card-hover">
+                <div class="text-center mb-4">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-cyber-blue/20 flex items-center justify-center text-3xl mb-4">🎓</div>
+                    <h3 class="text-2xl font-bold text-cyber-blue mb-2">المستوى المبتدئ</h3>
+                    <p class="text-gray-400">Entry Level</p>
+                </div>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-blue">▹</span>
+                        <a href="https://www.comptia.org/certifications/security" target="_blank" class="hover:text-cyber-blue transition-colors">CompTIA Security+</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-blue">▹</span>
+                        <a href="https://www.comptia.org/certifications/network" target="_blank" class="hover:text-cyber-blue transition-colors">CompTIA Network+</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-blue">▹</span>
+                        <a href="https://www.comptia.org/certifications/a" target="_blank" class="hover:text-cyber-blue transition-colors">CompTIA A+</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Intermediate -->
+            <div class="certification-badge phase-card rounded-2xl p-6 card-hover">
+                <div class="text-center mb-4">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-cyber-purple/20 flex items-center justify-center text-3xl mb-4">🏅</div>
+                    <h3 class="text-2xl font-bold text-cyber-purple mb-2">المستوى المتوسط</h3>
+                    <p class="text-gray-400">Intermediate</p>
+                </div>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-purple">▹</span>
+                        <a href="https://www.comptia.org/certifications/cybersecurity-analyst" target="_blank" class="hover:text-cyber-purple transition-colors">CompTIA CySA+</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-purple">▹</span>
+                        <a href="https://www.comptia.org/certifications/pentest" target="_blank" class="hover:text-cyber-purple transition-colors">CompTIA PenTest+</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-purple">▹</span>
+                        <a href="https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/" target="_blank" class="hover:text-cyber-purple transition-colors">CEH</a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Advanced -->
+            <div class="certification-badge phase-card rounded-2xl p-6 card-hover">
+                <div class="text-center mb-4">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-cyber-pink/20 flex items-center justify-center text-3xl mb-4">🏆</div>
+                    <h3 class="text-2xl font-bold text-cyber-pink mb-2">المستوى المتقدم</h3>
+                    <p class="text-gray-400">Advanced</p>
+                </div>
+                <ul class="space-y-3">
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-pink">▹</span>
+                        <a href="https://www.offensive-security.com/pwk-oscp/" target="_blank" class="hover:text-cyber-pink transition-colors">OSCP</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-pink">▹</span>
+                        <a href="https://www.isc2.org/Certifications/CISSP" target="_blank" class="hover:text-cyber-pink transition-colors">CISSP</a>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <span class="text-cyber-pink">▹</span>
+                        <a href="https://www.isaca.org/credentialing/cism" target="_blank" class="hover:text-cyber-pink transition-colors">CISM</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Learning Resources Section -->
+    <div class="container mx-auto px-4 py-16">
+        <h2 class="text-5xl font-bold text-center mb-16 gradient-text">موارد التعلم | Learning Resources</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Online Platforms -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">💻</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-blue">منصات التعلم</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">Online Platforms</p>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://tryhackme.com/" target="_blank" class="hover:text-cyber-blue transition-colors">TryHackMe</a></li>
+                    <li><a href="https://www.hackthebox.eu/" target="_blank" class="hover:text-cyber-blue transition-colors">HackTheBox</a></li>
+                    <li><a href="https://www.cybrary.it/" target="_blank" class="hover:text-cyber-blue transition-colors">Cybrary</a></li>
+                    <li><a href="https://portswigger.net/web-security" target="_blank" class="hover:text-cyber-blue transition-colors">Web Security Academy</a></li>
+                    <li><a href="https://pentesterlab.com/" target="_blank" class="hover:text-cyber-blue transition-colors">PentesterLab</a></li>
+                </ul>
+            </div>
+
+            <!-- Practice Labs -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">🔬</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-purple">المختبرات العملية</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">Practice Labs</p>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://www.vulnhub.com/" target="_blank" class="hover:text-cyber-purple transition-colors">VulnHub</a></li>
+                    <li><a href="https://github.com/digininja/DVWA" target="_blank" class="hover:text-cyber-purple transition-colors">DVWA</a></li>
+                    <li><a href="https://owasp.org/www-project-juice-shop/" target="_blank" class="hover:text-cyber-purple transition-colors">OWASP Juice Shop</a></li>
+                    <li><a href="https://overthewire.org/wargames/" target="_blank" class="hover:text-cyber-purple transition-colors">OverTheWire</a></li>
+                    <li><a href="https://www.root-me.org/" target="_blank" class="hover:text-cyber-purple transition-colors">Root Me</a></li>
+                </ul>
+            </div>
+
+            <!-- CTF Platforms -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">🚩</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-pink">مسابقات CTF</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">CTF Competitions</p>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://ctftime.org/" target="_blank" class="hover:text-cyber-pink transition-colors">CTFtime</a></li>
+                    <li><a href="https://picoctf.org/" target="_blank" class="hover:text-cyber-pink transition-colors">PicoCTF</a></li>
+                    <li><a href="https://ctflearn.com/" target="_blank" class="hover:text-cyber-pink transition-colors">CTFlearn</a></li>
+                    <li><a href="https://cryptohack.org/" target="_blank" class="hover:text-cyber-pink transition-colors">CryptoHack</a></li>
+                    <li><a href="https://ctf.hacker101.com/" target="_blank" class="hover:text-cyber-pink transition-colors">Hacker101 CTF</a></li>
+                </ul>
+            </div>
+
+            <!-- Communities -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">👥</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-green">المجتمعات</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">Communities</p>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="https://www.reddit.com/r/cybersecurity/" target="_blank" class="hover:text-cyber-green transition-colors">r/cybersecurity</a></li>
+                    <li><a href="https://www.reddit.com/r/netsec/" target="_blank" class="hover:text-cyber-green transition-colors">r/netsec</a></li>
+                    <li><a href="https://security.stackexchange.com/" target="_blank" class="hover:text-cyber-green transition-colors">Security StackExchange</a></li>
+                    <li><a href="https://owasp.org/" target="_blank" class="hover:text-cyber-green transition-colors">OWASP</a></li>
+                    <li><a href="https://discord.gg/tryhackme" target="_blank" class="hover:text-cyber-green transition-colors">TryHackMe Discord</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tools Section -->
+    <div class="container mx-auto px-4 py-16">
+        <h2 class="text-5xl font-bold text-center mb-16 gradient-text">أدوات الأمن السيبراني | Security Tools</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Reconnaissance -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <h3 class="text-2xl font-bold mb-4 text-cyber-blue">الاستطلاع | Reconnaissance</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <a href="https://nmap.org/" target="_blank" class="hover:text-cyber-blue transition-colors">Nmap</a>
+                        <span class="text-xs text-gray-500">Network Scanner</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.shodan.io/" target="_blank" class="hover:text-cyber-blue transition-colors">Shodan</a>
+                        <span class="text-xs text-gray-500">Search Engine</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://github.com/laramies/theHarvester" target="_blank" class="hover:text-cyber-blue transition-colors">theHarvester</a>
+                        <span class="text-xs text-gray-500">OSINT</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.maltego.com/" target="_blank" class="hover:text-cyber-blue transition-colors">Maltego</a>
+                        <span class="text-xs text-gray-500">OSINT</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vulnerability Assessment -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <h3 class="text-2xl font-bold mb-4 text-cyber-purple">فحص الثغرات | Vulnerability</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.openvas.org/" target="_blank" class="hover:text-cyber-purple transition-colors">OpenVAS</a>
+                        <span class="text-xs text-gray-500">Scanner</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.tenable.com/products/nessus" target="_blank" class="hover:text-cyber-purple transition-colors">Nessus</a>
+                        <span class="text-xs text-gray-500">Scanner</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://cirt.net/Nikto2" target="_blank" class="hover:text-cyber-purple transition-colors">Nikto</a>
+                        <span class="text-xs text-gray-500">Web Scanner</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://github.com/projectdiscovery/nuclei" target="_blank" class="hover:text-cyber-purple transition-colors">Nuclei</a>
+                        <span class="text-xs text-gray-500">Template-based</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Web Application -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <h3 class="text-2xl font-bold mb-4 text-cyber-pink">تطبيقات الويب | Web App</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <a href="https://portswigger.net/burp" target="_blank" class="hover:text-cyber-pink transition-colors">Burp Suite</a>
+                        <span class="text-xs text-gray-500">Proxy/Scanner</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.zaproxy.org/" target="_blank" class="hover:text-cyber-pink transition-colors">OWASP ZAP</a>
+                        <span class="text-xs text-gray-500">Scanner</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://sqlmap.org/" target="_blank" class="hover:text-cyber-pink transition-colors">SQLmap</a>
+                        <span class="text-xs text-gray-500">SQL Injection</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://github.com/xmendez/wfuzz" target="_blank" class="hover:text-cyber-pink transition-colors">Wfuzz</a>
+                        <span class="text-xs text-gray-500">Fuzzer</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Exploitation -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <h3 class="text-2xl font-bold mb-4 text-cyber-green">الاستغلال | Exploitation</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.metasploit.com/" target="_blank" class="hover:text-cyber-green transition-colors">Metasploit</a>
+                        <span class="text-xs text-gray-500">Framework</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://github.com/BC-SECURITY/Empire" target="_blank" class="hover:text-cyber-green transition-colors">Empire</a>
+                        <span class="text-xs text-gray-500">Post-Exploitation</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://beefproject.com/" target="_blank" class="hover:text-cyber-green transition-colors">BeEF</a>
+                        <span class="text-xs text-gray-500">Browser</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://github.com/BishopFox/sliver" target="_blank" class="hover:text-cyber-green transition-colors">Sliver</a>
+                        <span class="text-xs text-gray-500">C2 Framework</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Defensive -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <h3 class="text-2xl font-bold mb-4 text-cyber-blue">الدفاعي | Defensive</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.wireshark.org/" target="_blank" class="hover:text-cyber-blue transition-colors">Wireshark</a>
+                        <span class="text-xs text-gray-500">Packet Analyzer</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.snort.org/" target="_blank" class="hover:text-cyber-blue transition-colors">Snort</a>
+                        <span class="text-xs text-gray-500">IDS</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://wazuh.com/" target="_blank" class="hover:text-cyber-blue transition-colors">Wazuh</a>
+                        <span class="text-xs text-gray-500">SIEM</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://securityonionsolutions.com/" target="_blank" class="hover:text-cyber-blue transition-colors">Security Onion</a>
+                        <span class="text-xs text-gray-500">Monitoring</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Forensics -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <h3 class="text-2xl font-bold mb-4 text-cyber-purple">التحليل الجنائي | Forensics</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.autopsy.com/" target="_blank" class="hover:text-cyber-purple transition-colors">Autopsy</a>
+                        <span class="text-xs text-gray-500">Digital Forensics</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.volatilityfoundation.org/" target="_blank" class="hover:text-cyber-purple transition-colors">Volatility</a>
+                        <span class="text-xs text-gray-500">Memory</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://www.sleuthkit.org/" target="_blank" class="hover:text-cyber-purple transition-colors">Sleuth Kit</a>
+                        <span class="text-xs text-gray-500">Disk Analysis</span>
+                    </div>
+                    <div class="flex items-center justify-between">
+                        <a href="https://thehive-project.org/" target="_blank" class="hover:text-cyber-purple transition-colors">TheHive</a>
+                        <span class="text-xs text-gray-500">Incident Response</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Career Paths -->
+    <div class="container mx-auto px-4 py-16">
+        <h2 class="text-5xl font-bold text-center mb-16 gradient-text">المسارات المهنية | Career Paths</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Offensive Roles -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">⚔️</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-pink">الأدوار الهجومية</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">Offensive Roles</p>
+                <ul class="space-y-2 text-sm">
+                    <li class="text-center">Penetration Tester</li>
+                    <li class="text-center">Red Team Operator</li>
+                    <li class="text-center">Vulnerability Researcher</li>
+                    <li class="text-center">Exploit Developer</li>
+                </ul>
+            </div>
+
+            <!-- Defensive Roles -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">🛡️</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-blue">الأدوار الدفاعية</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">Defensive Roles</p>
+                <ul class="space-y-2 text-sm">
+                    <li class="text-center">Security Analyst</li>
+                    <li class="text-center">SOC Analyst</li>
+                    <li class="text-center">Incident Responder</li>
+                    <li class="text-center">Security Engineer</li>
+                </ul>
+            </div>
+
+            <!-- Management -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">👔</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-purple">الإدارة</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">Management</p>
+                <ul class="space-y-2 text-sm">
+                    <li class="text-center">CISO</li>
+                    <li class="text-center">Security Manager</li>
+                    <li class="text-center">GRC Specialist</li>
+                    <li class="text-center">Security Consultant</li>
+                </ul>
+            </div>
+
+            <!-- Specialized -->
+            <div class="phase-card rounded-2xl p-6 card-hover">
+                <div class="text-4xl mb-4 text-center">🔬</div>
+                <h3 class="text-xl font-bold text-center mb-4 text-cyber-green">التخصصات</h3>
+                <p class="text-sm text-center text-gray-400 mb-4">Specialized</p>
+                <ul class="space-y-2 text-sm">
+                    <li class="text-center">Malware Analyst</li>
+                    <li class="text-center">Cloud Security Specialist</li>
+                    <li class="text-center">Digital Forensic Analyst</li>
+                    <li class="text-center">AppSec Engineer</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- YouTube Channels -->
+    <div class="container mx-auto px-4 py-16">
+        <h2 class="text-5xl font-bold text-center mb-16 gradient-text">قنوات يوتيوب موصى بها | YouTube Channels</h2>
+        
+        <!-- Arabic Channels Section -->
+        <!-- <div class="mb-12">
+            <h3 class="text-3xl font-bold text-center mb-8 text-cyber-pink">🇸🇦 قنوات عربية | Arabic Channels</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+ 
+            
+            </div>
+        </div> -->
+
+        <!-- English Channels Section -->
+        <div>
+            <h3 class="text-3xl font-bold text-center mb-8 text-cyber-blue">🌍 قنوات إنجليزية | English Channels</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <a href="https://www.youtube.com/user/RootOfTheNull" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-blue">John Hammond</h4>
+                    <p class="text-xs text-gray-400 mt-2">CTF Walkthroughs</p>
+                </a>
+                   <a href="https://www.youtube.com/@TheSecurityAcademy" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">🎬</div>
+                    <h4 class="font-bold text-cyber-purple">Security Academy</h4>
+                    <p class="text-xs text-gray-400 mt-2">أكاديمية الأمن السيبراني</p>
+                </a>
+                <a href="https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-purple">IppSec</h4>
+                    <p class="text-xs text-gray-400 mt-2">HackTheBox Videos</p>
+                </a>
+                
+                <a href="https://www.youtube.com/channel/UC0ArlFuFYMpEewyRBzdLHiw" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-pink">The Cyber Mentor</h4>
+                    <p class="text-xs text-gray-400 mt-2">Ethical Hacking</p>
+                </a>
+                
+                <a href="https://www.youtube.com/user/NetworkChuck" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-green">NetworkChuck</h4>
+                    <p class="text-xs text-gray-400 mt-2">Networking & Security</p>
+                </a>
+                
+                <a href="https://www.youtube.com/channel/UCCZDt7MuC3Hzs6IH4xODLBw" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-blue">Nahamsec</h4>
+                    <p class="text-xs text-gray-400 mt-2">Bug Bounty</p>
+                </a>
+                
+                <a href="https://www.youtube.com/channel/UClcE-kVhqyiHCcjYwcpfj9w" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-purple">LiveOverflow</h4>
+                    <p class="text-xs text-gray-400 mt-2">Exploit Development</p>
+                </a>
+
+                
+                <a href="https://www.youtube.com/user/RapidBug" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-green">InsiderPhD</h4>
+                    <p class="text-xs text-gray-400 mt-2">Web Security</p>
+                </a>
+                
+                <a href="https://www.youtube.com/c/SANSOffensiveOperations" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-blue">SANS Offensive Ops</h4>
+                    <p class="text-xs text-gray-400 mt-2">Advanced Security</p>
+                </a>
+                
+                <a href="https://www.youtube.com/user/DEFCONConference" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-purple">DEF CON</h4>
+                    <p class="text-xs text-gray-400 mt-2">Conference Talks</p>
+                </a>
+                
+                <a href="https://www.youtube.com/user/BlackHatOfficialYT" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-pink">Black Hat</h4>
+                    <p class="text-xs text-gray-400 mt-2">Security Research</p>
+                </a>
+                
+                <a href="https://www.youtube.com/c/HackerSploit" target="_blank" class="phase-card rounded-2xl p-6 card-hover text-center">
+                    <div class="text-4xl mb-3">📺</div>
+                    <h4 class="font-bold text-cyber-green">HackerSploit</h4>
+                    <p class="text-xs text-gray-400 mt-2">Penetration Testing</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="container mx-auto px-4 py-16 text-center">
+        <div class="phase-card rounded-2xl p-8 max-w-4xl mx-auto">
+            <div class="mb-8">
+                <p class="text-2xl font-bold mb-4 gradient-text">
+                    "الأمن هو عملية مستمرة، وليس منتجاً نهائياً"
+                </p>
+                <p class="text-xl text-gray-400">
+                    "Security is a process, not a product." - Bruce Schneier
+                </p>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 mt-8">
+                <p class="text-lg mb-4">
+                    صُنع بـ ❤️ بواسطة | Made with ❤️ by <span class="text-cyber-blue font-bold">Ibrahim Alasaad</span>
+                </p>
+                <p class="text-sm text-gray-400">
+                    تحديث مستمر | Continuously Updated | 2026
+                </p>
+            </div>
+            
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="fixed left-8 bottom-8 w-14 h-14 bg-gradient-to-r from-cyber-blue to-cyber-purple rounded-full flex items-center justify-center text-2xl opacity-0 transition-all hover:scale-110 glow z-50">
+        ↑
+    </button>
+
+    <script>
+        // Scroll to Top functionality
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollToTopBtn.style.opacity = '1';
+            } else {
+                scrollToTopBtn.style.opacity = '0';
+            }
+        });
+        
+        scrollToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
